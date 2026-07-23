@@ -9,7 +9,7 @@ using System.Reflection;
 namespace PostRaidResources
 {
     
-    [BepInPlugin("PostRaidResources.UniqueGUID", "PostRaidResources", "2.0.0")]
+    [BepInPlugin("com.tkmaida.postraidresources", "PostRaidResources", "2.0.0")]
     public class Plugin : BaseUnityPlugin
     {
         public static ManualLogSource LogSource;
